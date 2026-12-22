@@ -34,6 +34,25 @@ hardware it manages, and the reasoning behind it survives me leaving the room.
 
 ---
 
+### Research
+
+#### [`lorawan-thesis-testbed`](https://github.com/Shawn-Falconbury/lorawan-thesis-testbed) &nbsp;·&nbsp; ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+Detecting **protocol-defiant ADR abuse in LoRaWAN v1.1** at the network server:
+an enrolled device keeps the ADR bit set but refuses the network's data-rate
+commands. Measured on a live testbed of real end devices, a real gateway and a
+ChirpStack network server, with no simulation. Three one-class detectors
+(Isolation Forest, One-Class SVM, a shallow autoencoder) are evaluated under a
+pre-registered analysis, and the stored scores reproduce exactly from the
+published data.
+
+| | |
+|---|---|
+| **Code** | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543833.svg)](https://doi.org/10.5281/zenodo.25543833) &nbsp; MIT |
+| **Data** | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539587.svg)](https://doi.org/10.5281/zenodo.25539587) &nbsp; CC BY 4.0. A seven-day benign baseline, 60 paired attack and honest episodes, and a 60-episode follow-up run. |
+
+---
+
 ### Featured work
 
 #### [`ansible-library`](https://github.com/Shawn-Falconbury/ansible-library) &nbsp;·&nbsp; ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Ansible](https://img.shields.io/badge/-Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
